@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>輔大新生全攻略捷徑</title>
+    <style>
+        :root {
+            --bg-color: #ECEEF1;
+            --card-bg: #ffffff;
+            --primary-color: #003d79; /* 輔大藍風格 */
+            --accent-color: #f8f9fa;
+            --text-main: #333;
+            --text-muted: #666;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-hover: 0 10px 15px rgba(0,0,0,0.15);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            margin: 0;
+            padding: 20px;
+            color: var(--text-main);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* 佈局：左邊主內容，右邊側邊欄 */
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* 左邊連結區 */
+        .links-section {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        /* 按鍵樣式 */
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease; /* 平滑過渡 */
+            border: 1px solid transparent;
+        }
+
+        /* 電腦版：滑鼠移上去上浮 */
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: var(--shadow-hover);
+                border-color: var(--primary-color);
+            }
+        }
+
+        /* 點擊時變暗的效果（支援電腦與行動裝置） */
+        .card:active {
+            background-color: #e2e6ea;
+            transform: scale(0.98); /* 輕微縮小增加按壓感 */
+        }
+
+        .card h3 {
+            margin: 0 0 8px 0;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* 右邊勾選區 */
+        .todo-section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            height: fit-content;
+            position: sticky;
+            top: 20px;
+        }
+
+        .todo-section h2 {
+            margin-top: 0;
+            font-size: 1.1rem;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 10px;
+        }
+
+        .todo-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            cursor: pointer;
+        }
+
+        .todo-item input {
+            margin-right: 10px;
+            width: 18px;
+            height: 18px;
+        }
+
+        /* 響應式：手機版變一欄 */
+        @media (max-width: 900px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+            .todo-section {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>輔大新生適應平台</h1>
+        <p>學長姊為你整理的常用捷徑與清單</p>
+    </div>
+
+    <div class="layout">
+        <div class="links-section">
+            
+            <a href="https://fjcuadm.fju.edu.tw/speed.php?id=2" target="_blank" class="card">
+                <h3>輔大新生專區</h3>
+                <p>學校註冊注意事項都在這！內含超詳盡的入學指南。</p>
+            </a>
+
+            <a href="https://portal.fju.edu.tw/student/" target="_blank" class="card">
+                <h3>學生資訊入口網 (Portal)</h3>
+                <p>常用功能：選課系統、課程大綱查詢、台薪學雜費入口、學生社團活動管理。</p>
+            </a>
+
+            <a href="https://sis.fju.edu.tw/#/" target="_blank" class="card">
+                <h3>學生資訊平台 (MyFJU)</h3>
+                <p>用於上傳個人資料、查看學期成績與學分狀況。</p>
+            </a>
+
+            <a href="https://classin.info" target="_blank" class="card">
+                <h3>選課常用網站 (ClassIn)</h3>
+                <p>選課季必備！查看學長姊的心得與選課模擬。</p>
+            </a>
+
+            <a href="http://www.secretariat.fju.edu.tw/article.jsp?articleID=8" target="_blank" class="card">
+                <h3>學校行事曆</h3>
+                <p>掌握期中考、放假、選課等重要時程。</p>
+            </a>
+
+            <a href="https://outlook.cloud.microsoft/mail" target="_blank" class="card">
+                <h3>學校 Email (Outlook)</h3>
+                <p>接收學校官方通知與教授聯繫的正式管道。</p>
+            </a>
+
+            <a href="https://oj.cyhsieh.com" target="_blank" class="card">
+                <h3>程式設計 OJ 平台</h3>
+                <p>老師出作業的地方。若看不到題目，請點選 Content —> Problems。</p>
+            </a>
+
+        </div>
+
+        <div class="todo-section">
+            <h2>新生註冊進度表</h2>
+            <label class="todo-item"><input type="checkbox"> 基本資料填寫</label>
+            <label class="todo-item"><input type="checkbox"> 照片上傳</label>
+            <label class="todo-item"><input type="checkbox"> 繳納學雜費</label>
+            <label class="todo-item"><input type="checkbox"> 兵役意向調查</label>
+            <label class="todo-item"><input type="checkbox"> 體檢預約/繳交</label>
+            <label class="todo-item"><input type="checkbox"> 住宿申請(如有需求)</label>
+            <label class="todo-item"><input type="checkbox"> 領取學生證</label>
+            <p style="font-size: 0.8rem; color: #888; margin-top: 20px;">* 詳細流程請參閱新生專區</p>
+        </div>
+    </div>
+
+</body>
+</html>
